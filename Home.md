@@ -14,4 +14,4 @@
 
 ## 1주차
 
-#### 로그인/회원가입 기능
+#### 로그인/회원가입 기능[ 상세정보 ](https://github.com/dorandoran104/CarrotMarket_Clone/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%EA%B8%B0%EB%8A%A5)
