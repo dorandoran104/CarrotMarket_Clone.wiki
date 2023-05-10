@@ -1,1 +1,16 @@
-Welcome to the CarrotMarket_Clone wiki!
+# 학원 팀 프로젝트_SPRING Project 당근마켓 클론 코딩
+
+## 곧 수료이면서 팀 프로젝트 겸 스터디를 위해 널리 알려진 중고 거래 플랫폼인 당근마켓을 클론 코딩 해보기로 했습니다.
+
+1주차씩 기능을 공부하면서 적용해보기로 했습니다.
+
+## 사용 기술
+* java
+* spring
+* jquery
+* jsp,jstl
+* mybatis
+* oracle
+
+## 1주차
+#### 로그인/회원가입 기능
